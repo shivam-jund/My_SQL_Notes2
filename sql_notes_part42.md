@@ -313,4 +313,19 @@ RTO                            → Acceptable DOWNTIME
 3-2-1                          → 3 copies / 2 media types / 1 off-site
 ```
 
+
+pg_dump                        → Logical backup of ONE database
+pg_dumpall                     → Logical backup of ALL databases
+pg_dumpall --globals-only      → Roles + other global objects
+pg_restore                     → Restore archive-format pg_dump backups
+psql                           → Restore plain SQL scripts / pg_dumpall output
+
+WAL                            → PostgreSQL's change/recovery log
+Base Backup                    → Starting physical state
+Base Backup + WAL              → PITR capability
+PITR                           → Recover to a chosen point in time
+
+RPO                            → Acceptable DATA LOSS
+RTO                            → Acceptable DOWNTIME
+3-2-1                          → 3 copies / 2 media types / 1 off-site
 ---
